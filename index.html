@@ -1,0 +1,1958 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>ÖIF Master | تحضير امتحانات ÖIF في النمسا</title>
+<meta name="description" content="موقع تعليمي عربي-ألماني لتحضير امتحانات ÖIF في النمسا - نماذج امتحانات، أسئلة تدريبية، وحلول للمستويات A2 إلى C1">
+<meta name="keywords" content="ÖIF, امتحانات النمسا, Deutschprufung, Integrationsprufung, Werte- und Orientierungswissen, A2, B1, B2, C1, Sprachportal">
+<meta name="author" content="ÖIF Master">
+<meta name="theme-color" content="#0ea5e9">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="https://ik.imagekit.io/imgayoub/LOGO/ayoub.pw%20logo%20many%20size/no%20background/favicon-32x32.png?updatedAt=1778461922147">
+<link rel="apple-touch-icon" href="https://ik.imagekit.io/imgayoub/LOGO/ayoub.pw%20logo%20many%20size/no%20background/apple-touch-icon.png?updatedAt=1778461922147">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        'arabic': ['Cairo', 'Tajawal', 'sans-serif'],
+        'latin': ['Inter', 'sans-serif'],
+      },
+      colors: {
+        'primary': '#0ea5e9',
+        'primary-dark': '#0284c7',
+        'secondary': '#10b981',
+        'accent': '#f59e0b',
+        'surface': '#f8fafc',
+        'surface-dark': '#0f172a',
+      }
+    }
+  }
+}
+</script>
+
+<style>
+:root {
+  --primary: #0ea5e9;
+  --primary-dark: #0284c7;
+  --secondary: #10b981;
+  --accent: #f59e0b;
+  --danger: #ef4444;
+  --surface: #f8fafc;
+  --surface-elevated: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --border: #e2e8f0;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --radius: 16px;
+  --radius-sm: 12px;
+  --radius-lg: 24px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.dark {
+  --surface: #0f172a;
+  --surface-elevated: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+  --border: #334155;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+body {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  background: var(--surface);
+  color: var(--text-primary);
+  line-height: 1.7;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+  overflow-x: hidden;
+}
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--text-muted); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideInRight { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+
+.app-container { display: flex; flex-direction: column; min-height: 100vh; }
+
+.main-header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(248, 250, 252, 0.85); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border); transition: var(--transition);
+}
+.dark .main-header { background: rgba(15, 23, 42, 0.85); }
+.header-inner { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+.logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; cursor: pointer; }
+.logo-img { width: 40px; height: 40px; border-radius: 10px; object-fit: contain; }
+.logo-text { font-size: 1.5rem; font-weight: 800; background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.logo-sub { font-size: 0.7rem; color: var(--text-muted); font-weight: 500; margin-top: -4px; }
+.nav-desktop { display: none; align-items: center; gap: 0.5rem; }
+.nav-link { padding: 0.5rem 1rem; border-radius: var(--radius-sm); color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: var(--transition); cursor: pointer; border: none; background: none; font-family: inherit; }
+.nav-link:hover, .nav-link.active { color: var(--primary); background: rgba(14, 165, 233, 0.1); }
+.header-actions { display: flex; align-items: center; gap: 0.5rem; }
+.btn-icon { width: 40px; height: 40px; border-radius: 50%; border: none; background: transparent; color: var(--text-secondary); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); font-size: 1.1rem; }
+.btn-icon:hover { background: var(--border); color: var(--text-primary); }
+.btn-menu { display: flex; }
+
+.mobile-menu-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 1001; opacity: 0; visibility: hidden; transition: var(--transition); }
+.mobile-menu-overlay.open { opacity: 1; visibility: visible; }
+.mobile-menu { position: fixed; top: 0; right: 0; width: 280px; height: 100vh; background: var(--surface-elevated); z-index: 1002; transform: translateX(100%); transition: transform 0.3s ease; padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; overflow-y: auto; }
+.mobile-menu.open { transform: translateX(0); }
+.mobile-menu-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
+.mobile-nav-link { padding: 0.875rem 1rem; border-radius: var(--radius-sm); color: var(--text-primary); text-decoration: none; font-weight: 500; transition: var(--transition); cursor: pointer; border: none; background: none; font-family: inherit; text-align: right; font-size: 1rem; display: flex; align-items: center; gap: 0.75rem; }
+.mobile-nav-link:hover, .mobile-nav-link.active { background: rgba(14, 165, 233, 0.1); color: var(--primary); }
+.mobile-nav-link .icon { font-size: 1.2rem; width: 24px; text-align: center; }
+
+.main-content { flex: 1; padding-top: 64px; }
+.page-section { display: none; animation: fadeIn 0.4s ease-out; }
+.page-section.active { display: block; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+
+.hero { position: relative; padding: 4rem 0 3rem; overflow: hidden; }
+.hero-bg { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(14,165,233,0.08) 0%, rgba(16,185,129,0.05) 50%, rgba(245,158,11,0.03) 100%); z-index: 0; }
+.dark .hero-bg { background: linear-gradient(135deg, rgba(14,165,233,0.05) 0%, rgba(16,185,129,0.03) 50%, rgba(245,158,11,0.02) 100%); }
+.hero-pattern { position: absolute; inset: 0; opacity: 0.03; background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23000000' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+.hero-content { position: relative; z-index: 1; text-align: center; }
+.hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: rgba(14, 165, 233, 0.1); border: 1px solid rgba(14, 165, 233, 0.2); border-radius: 100px; color: var(--primary); font-size: 0.85rem; font-weight: 600; margin-bottom: 1.5rem; animation: fadeInUp 0.6s ease-out 0.1s both; }
+.hero-title { font-size: 2.5rem; font-weight: 800; line-height: 1.2; margin-bottom: 1rem; background: linear-gradient(135deg, var(--text-primary), var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; animation: fadeInUp 0.6s ease-out 0.2s both; }
+.hero-desc { font-size: 1.1rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto 2rem; animation: fadeInUp 0.6s ease-out 0.3s both; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; animation: fadeInUp 0.6s ease-out 0.4s both; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem 1.5rem; border-radius: var(--radius-sm); font-family: inherit; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: var(--transition); border: none; text-decoration: none; white-space: nowrap; }
+.btn-primary { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; box-shadow: 0 4px 14px rgba(14, 165, 233, 0.3); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(14, 165, 233, 0.4); }
+.btn-secondary { background: var(--surface-elevated); color: var(--text-primary); border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+.btn-secondary:hover { background: var(--border); transform: translateY(-2px); }
+.btn-success { background: linear-gradient(135deg, var(--secondary), #059669); color: white; box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3); }
+.btn-success:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4); }
+.btn-accent { background: linear-gradient(135deg, var(--accent), #d97706); color: white; box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3); }
+.btn-accent:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4); }
+.btn-ghost { background: transparent; color: var(--text-secondary); border: 1px solid var(--border); }
+.btn-ghost:hover { background: var(--border); color: var(--text-primary); }
+.btn-sm { padding: 0.5rem 1rem; font-size: 0.85rem; }
+.btn-lg { padding: 1rem 2rem; font-size: 1.05rem; }
+
+.card { background: var(--surface-elevated); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.5rem; transition: var(--transition); box-shadow: var(--shadow-sm); }
+.card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); border-color: rgba(14, 165, 233, 0.2); }
+.card-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; color: var(--text-primary); }
+.card-text { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; }
+
+.level-card { position: relative; background: var(--surface-elevated); border-radius: var(--radius); border: 2px solid var(--border); padding: 2rem 1.5rem; text-align: center; transition: var(--transition); cursor: pointer; overflow: hidden; }
+.level-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--primary), var(--secondary)); transform: scaleX(0); transition: transform 0.3s ease; }
+.level-card:hover::before { transform: scaleX(1); }
+.level-card:hover { border-color: var(--primary); transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.level-badge { display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 50%; font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem; color: white; }
+.level-badge.a2 { background: linear-gradient(135deg, #10b981, #059669); }
+.level-badge.b1 { background: linear-gradient(135deg, #0ea5e9, #0284c7); }
+.level-badge.b2 { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+.level-badge.c1 { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.level-name { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; }
+.level-desc { color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1.5rem; }
+.level-skills { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: center; margin-bottom: 1.5rem; }
+.skill-tag { padding: 0.25rem 0.75rem; border-radius: 100px; font-size: 0.75rem; font-weight: 600; background: rgba(14, 165, 233, 0.1); color: var(--primary); }
+
+.skill-card { background: var(--surface-elevated); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.5rem; transition: var(--transition); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.skill-card:hover { border-color: var(--primary); transform: translateY(-4px); box-shadow: var(--shadow); }
+.skill-icon { width: 56px; height: 56px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; }
+.skill-icon.hoeren { background: linear-gradient(135deg, #ef4444, #dc2626); }
+.skill-icon.lesen { background: linear-gradient(135deg, #0ea5e9, #0284c7); }
+.skill-icon.schreiben { background: linear-gradient(135deg, #10b981, #059669); }
+.skill-icon.sprechen { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.skill-icon.sprachbausteine { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+
+.question-card { background: var(--surface-elevated); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.5rem; margin-bottom: 1rem; transition: var(--transition); }
+.question-card:hover { box-shadow: var(--shadow); }
+.question-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border); }
+.question-number { width: 32px; height: 32px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; }
+.question-type { padding: 0.2rem 0.6rem; border-radius: 100px; font-size: 0.7rem; font-weight: 600; background: rgba(14, 165, 233, 0.1); color: var(--primary); }
+.question-text { font-size: 1.05rem; font-weight: 600; margin-bottom: 1rem; line-height: 1.6; }
+.question-text .de { display: block; color: var(--text-primary); margin-bottom: 0.5rem; }
+.question-text .ar { display: block; color: var(--text-secondary); font-size: 0.95rem; font-weight: 400; }
+.options-list { display: flex; flex-direction: column; gap: 0.5rem; }
+.option-item { display: flex; align-items: center; gap: 0.75rem; padding: 0.875rem 1rem; border-radius: var(--radius-sm); border: 2px solid var(--border); cursor: pointer; transition: var(--transition); background: var(--surface); }
+.option-item:hover { border-color: var(--primary); background: rgba(14, 165, 233, 0.05); }
+.option-item.selected { border-color: var(--primary); background: rgba(14, 165, 233, 0.1); }
+.option-item.correct { border-color: var(--secondary); background: rgba(16, 185, 129, 0.1); }
+.option-item.wrong { border-color: var(--danger); background: rgba(239, 68, 68, 0.1); }
+.option-letter { width: 28px; height: 28px; border-radius: 50%; background: var(--border); color: var(--text-secondary); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; flex-shrink: 0; transition: var(--transition); }
+.option-item.selected .option-letter, .option-item.correct .option-letter { background: var(--primary); color: white; }
+.option-item.correct .option-letter { background: var(--secondary); }
+.option-item.wrong .option-letter { background: var(--danger); color: white; }
+
+.progress-container { width: 100%; height: 8px; background: var(--border); border-radius: 100px; overflow: hidden; margin: 1rem 0; }
+.progress-bar { height: 100%; background: linear-gradient(90deg, var(--primary), var(--secondary)); border-radius: 100px; transition: width 0.5s ease; position: relative; }
+.progress-bar::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); animation: shimmer 2s infinite; }
+
+.stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.stat-card { background: var(--surface-elevated); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.25rem; text-align: center; transition: var(--transition); }
+.stat-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.stat-value { font-size: 1.75rem; font-weight: 800; background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.stat-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem; }
+
+.alert { padding: 1rem 1.25rem; border-radius: var(--radius-sm); display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 1.5rem; }
+.alert-info { background: rgba(14, 165, 233, 0.1); border: 1px solid rgba(14, 165, 233, 0.2); color: var(--primary); }
+.alert-warning { background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.2); color: #d97706; }
+.alert-success { background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); color: #059669; }
+
+.tabs-container { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; overflow-x: auto; padding-bottom: 0.5rem; -webkit-overflow-scrolling: touch; }
+.tab-btn { padding: 0.6rem 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-elevated); color: var(--text-secondary); font-family: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: var(--transition); white-space: nowrap; flex-shrink: 0; }
+.tab-btn:hover { border-color: var(--primary); color: var(--primary); }
+.tab-btn.active { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border-color: transparent; box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3); }
+
+.filter-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+.chip { padding: 0.4rem 1rem; border-radius: 100px; border: 1px solid var(--border); background: var(--surface-elevated); color: var(--text-secondary); font-family: inherit; font-size: 0.85rem; font-weight: 500; cursor: pointer; transition: var(--transition); }
+.chip:hover { border-color: var(--primary); color: var(--primary); }
+.chip.active { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border-color: transparent; }
+
+.search-box { position: relative; margin-bottom: 1.5rem; }
+.search-input { width: 100%; padding: 0.875rem 1rem 0.875rem 3rem; border-radius: var(--radius-sm); border: 2px solid var(--border); background: var(--surface-elevated); color: var(--text-primary); font-family: inherit; font-size: 1rem; transition: var(--transition); }
+.search-input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1); }
+.search-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 1.1rem; }
+
+.section-title { font-size: 1.75rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--text-primary); }
+.section-subtitle { color: var(--text-secondary); margin-bottom: 2rem; font-size: 1rem; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.grid-3 { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.grid-4 { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 640px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } .grid-3 { grid-template-columns: repeat(2, 1fr); } .grid-4 { grid-template-columns: repeat(2, 1fr); } .stats-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 768px) { .nav-desktop { display: flex; } .btn-menu { display: none; } .hero-title { font-size: 3.5rem; } .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1024px) { .grid-4 { grid-template-columns: repeat(4, 1fr); } .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+
+.main-footer { background: var(--surface-elevated); border-top: 1px solid var(--border); padding: 3rem 0 1.5rem; margin-top: auto; }
+.footer-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-bottom: 2rem; }
+.footer-brand { max-width: 300px; }
+.footer-brand .logo-text { font-size: 1.25rem; margin-bottom: 0.5rem; }
+.footer-brand p { color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; }
+.footer-links h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-primary); }
+.footer-links a { display: block; color: var(--text-secondary); text-decoration: none; font-size: 0.85rem; padding: 0.35rem 0; transition: var(--transition); cursor: pointer; }
+.footer-links a:hover { color: var(--primary); }
+.footer-bottom { border-top: 1px solid var(--border); padding-top: 1.5rem; text-align: center; color: var(--text-muted); font-size: 0.8rem; }
+@media (min-width: 640px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr 1fr; } }
+
+.exam-type-card { background: var(--surface-elevated); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.5rem; transition: var(--transition); }
+.exam-type-card:hover { box-shadow: var(--shadow); border-color: var(--primary); }
+.exam-type-icon { width: 48px; height: 48px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1rem; }
+
+.model-card { background: var(--surface-elevated); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.25rem; transition: var(--transition); display: flex; flex-direction: column; gap: 0.75rem; }
+.model-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.model-header { display: flex; align-items: center; justify-content: space-between; }
+.model-level { padding: 0.25rem 0.75rem; border-radius: 100px; font-size: 0.75rem; font-weight: 700; color: white; }
+.model-type { padding: 0.2rem 0.6rem; border-radius: 100px; font-size: 0.7rem; font-weight: 600; background: var(--border); color: var(--text-secondary); }
+.model-name { font-weight: 700; font-size: 1rem; }
+.model-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.model-meta-tag { display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.75rem; color: var(--text-muted); }
+.model-meta-tag .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--secondary); }
+
+.link-card { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; background: var(--surface-elevated); border-radius: var(--radius-sm); border: 1px solid var(--border); text-decoration: none; color: var(--text-primary); transition: var(--transition); margin-bottom: 0.75rem; }
+.link-card:hover { border-color: var(--primary); box-shadow: var(--shadow); transform: translateX(-4px); }
+.link-card .link-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(14, 165, 233, 0.1); color: var(--primary); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+.link-card .link-info { flex: 1; }
+.link-card .link-title { font-weight: 600; font-size: 0.95rem; }
+.link-card .link-desc { font-size: 0.8rem; color: var(--text-muted); }
+.link-card .link-arrow { color: var(--text-muted); font-size: 1.2rem; }
+
+.tip-card { background: var(--surface-elevated); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.5rem; transition: var(--transition); }
+.tip-card:hover { box-shadow: var(--shadow); }
+.tip-card .tip-number { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; margin-bottom: 1rem; }
+.tip-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
+.tip-card p, .tip-card ul { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; }
+.tip-card ul { padding-right: 1.25rem; }
+.tip-card li { margin-bottom: 0.5rem; }
+
+.faq-item { background: var(--surface-elevated); border-radius: var(--radius-sm); border: 1px solid var(--border); margin-bottom: 0.75rem; overflow: hidden; }
+.faq-question { padding: 1rem 1.25rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 600; transition: var(--transition); }
+.faq-question:hover { background: rgba(14, 165, 233, 0.03); }
+.faq-question .icon { transition: transform 0.3s ease; font-size: 1.2rem; color: var(--text-muted); }
+.faq-item.open .faq-question .icon { transform: rotate(180deg); }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+.faq-item.open .faq-answer { max-height: 500px; }
+.faq-answer-inner { padding: 0 1.25rem 1.25rem; color: var(--text-secondary); line-height: 1.7; font-size: 0.9rem; }
+
+.quiz-container { max-width: 700px; margin: 0 auto; }
+.quiz-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.5rem; }
+.quiz-score { display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: rgba(14, 165, 233, 0.1); border-radius: var(--radius-sm); color: var(--primary); font-weight: 600; }
+.quiz-actions { display: flex; gap: 0.5rem; margin-top: 1.5rem; flex-wrap: wrap; }
+
+.mock-timer { position: sticky; top: 64px; z-index: 50; background: var(--surface-elevated); border-bottom: 1px solid var(--border); padding: 0.75rem 0; margin-bottom: 1.5rem; }
+.timer-display { display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-size: 1.5rem; font-weight: 700; font-family: 'Inter', monospace; color: var(--text-primary); }
+.timer-display.warning { color: var(--accent); animation: pulse 1s infinite; }
+.timer-display.danger { color: var(--danger); animation: pulse 0.5s infinite; }
+
+.fav-btn { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 1.3rem; transition: var(--transition); padding: 0.25rem; }
+.fav-btn:hover, .fav-btn.active { color: #ef4444; }
+
+.toast-container { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%); z-index: 2000; display: flex; flex-direction: column; gap: 0.5rem; pointer-events: none; }
+.toast { background: var(--surface-elevated); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.875rem 1.25rem; box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 0.75rem; animation: fadeInUp 0.3s ease-out; pointer-events: auto; min-width: 280px; }
+.toast-success { border-right: 4px solid var(--secondary); }
+.toast-error { border-right: 4px solid var(--danger); }
+.toast-info { border-right: 4px solid var(--primary); }
+
+.back-to-top { position: fixed; bottom: 1.5rem; right: 1.5rem; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4); transition: var(--transition); opacity: 0; visibility: hidden; z-index: 100; }
+.back-to-top.visible { opacity: 1; visibility: visible; }
+.back-to-top:hover { transform: translateY(-4px); }
+
+.empty-state { text-align: center; padding: 3rem 1rem; }
+.empty-state-icon { font-size: 4rem; margin-bottom: 1rem; opacity: 0.3; }
+.empty-state-title { font-size: 1.25rem; font-weight: 700; color: var(--text-secondary); margin-bottom: 0.5rem; }
+.empty-state-desc { color: var(--text-muted); font-size: 0.9rem; }
+
+.section-padding { padding: 3rem 0; }
+.divider { height: 1px; background: linear-gradient(90deg, transparent, var(--border), transparent); margin: 2rem 0; }
+.badge { display: inline-flex; align-items: center; padding: 0.2rem 0.6rem; border-radius: 100px; font-size: 0.75rem; font-weight: 600; }
+.badge-green { background: rgba(16, 185, 129, 0.1); color: #059669; }
+.badge-blue { background: rgba(14, 165, 233, 0.1); color: var(--primary); }
+.badge-orange { background: rgba(245, 158, 11, 0.1); color: #d97706; }
+.badge-red { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+.badge-purple { background: rgba(139, 92, 246, 0.1); color: #8b5cf6; }
+
+.action-btns { display: flex; gap: 0.5rem; margin-top: 1rem; }
+.action-btn { padding: 0.5rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); color: var(--text-secondary); font-family: inherit; font-size: 0.85rem; cursor: pointer; transition: var(--transition); display: inline-flex; align-items: center; gap: 0.4rem; }
+.action-btn:hover { border-color: var(--primary); color: var(--primary); background: rgba(14, 165, 233, 0.05); }
+
+.topic-filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+.topic-chip { padding: 0.5rem 1rem; border-radius: 100px; border: 1px solid var(--border); background: var(--surface-elevated); color: var(--text-secondary); font-family: inherit; font-size: 0.85rem; font-weight: 500; cursor: pointer; transition: var(--transition); }
+.topic-chip:hover { border-color: var(--primary); color: var(--primary); }
+.topic-chip.active { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: white; border-color: transparent; }
+
+.answer-reveal { margin-top: 1rem; padding: 1rem; border-radius: var(--radius-sm); background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.2); display: none; }
+.answer-reveal.show { display: block; animation: fadeIn 0.3s ease-out; }
+.answer-reveal .correct-answer { color: #059669; font-weight: 700; }
+.answer-reveal .explanation { color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.5rem; }
+
+@media (max-width: 640px) { .hero-title { font-size: 1.75rem; } .hero-desc { font-size: 0.95rem; } .section-title { font-size: 1.4rem; } .container { padding: 0 1rem; } .header-inner { padding: 0 1rem; } .card { padding: 1.25rem; } }
+@media print { .main-header, .main-footer, .btn-menu, .back-to-top, .toast-container { display: none !important; } .main-content { padding-top: 0; } body { background: white; color: black; } }
+::selection { background: rgba(14, 165, 233, 0.3); color: inherit; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+</style>
+<base target="_blank">
+</head>
+<body>
+<div class="app-container">
+
+<!-- ===== HEADER ===== -->
+<header class="main-header" id="header">
+  <div class="header-inner">
+    <a href="#" class="logo" onclick="navigateTo('home'); return false;">
+      <img src="https://ik.imagekit.io/imgayoub/LOGO/ayoub.pw%20logo%20many%20size/no%20background/android-chrome-192x192.png?updatedAt=1778461922147" alt="ÖIF Master" class="logo-img">
+      <div>
+        <div class="logo-text">ÖIF Master</div>
+        <div class="logo-sub">تحضير امتحانات ÖIF</div>
+      </div>
+    </a>
+    <nav class="nav-desktop">
+      <button class="nav-link active" onclick="navigateTo('home')" data-page="home">الرئيسية</button>
+      <button class="nav-link" onclick="navigateTo('levels')" data-page="levels">المستويات</button>
+      <button class="nav-link" onclick="navigateTo('training')" data-page="training">التدريب</button>
+      <button class="nav-link" onclick="navigateTo('models')" data-page="models">النماذج</button>
+      <button class="nav-link" onclick="navigateTo('wow')" data-page="wow">Werte & Orientierung</button>
+      <button class="nav-link" onclick="navigateTo('links')" data-page="links">روابط رسمية</button>
+      <button class="nav-link" onclick="navigateTo('tips')" data-page="tips">نصائح</button>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-icon" onclick="toggleDarkMode()" title="تبديل الوضع الليلي/النهاري" id="theme-btn">🌙</button>
+      <button class="btn-icon btn-menu" onclick="toggleMobileMenu()" title="القائمة">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu-overlay" id="mobileOverlay" onclick="toggleMobileMenu()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-header">
+    <div class="logo-text">ÖIF Master</div>
+    <button class="btn-icon" onclick="toggleMobileMenu()">✕</button>
+  </div>
+  <button class="mobile-nav-link active" onclick="navigateTo('home'); toggleMobileMenu();" data-page="home"><span class="icon">🏠</span> الرئيسية</button>
+  <button class="mobile-nav-link" onclick="navigateTo('levels'); toggleMobileMenu();" data-page="levels"><span class="icon">📊</span> المستويات</button>
+  <button class="mobile-nav-link" onclick="navigateTo('training'); toggleMobileMenu();" data-page="training"><span class="icon">📝</span> التدريب حسب المهارة</button>
+  <button class="mobile-nav-link" onclick="navigateTo('models'); toggleMobileMenu();" data-page="models"><span class="icon">📄</span> نماذج الامتحانات</button>
+  <button class="mobile-nav-link" onclick="navigateTo('wow'); toggleMobileMenu();" data-page="wow"><span class="icon">🇦🇹</span> Werte & Orientierung</button>
+  <button class="mobile-nav-link" onclick="navigateTo('links'); toggleMobileMenu();" data-page="links"><span class="icon">🔗</span> روابط رسمية</button>
+  <button class="mobile-nav-link" onclick="navigateTo('tips'); toggleMobileMenu();" data-page="tips"><span class="icon">💡</span> نصائح النجاح</button>
+  <button class="mobile-nav-link" onclick="navigateTo('faq'); toggleMobileMenu();" data-page="faq"><span class="icon">❓</span> الأسئلة الشائعة</button>
+  <div style="margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--border);">
+    <div class="stats-grid" style="margin-bottom: 1rem;">
+      <div class="stat-card"><div class="stat-value" id="mobileSolvedCount">0</div><div class="stat-label">سؤال محلول</div></div>
+      <div class="stat-card"><div class="stat-value" id="mobileCorrectCount">0</div><div class="stat-label">إجابة صحيحة</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="main-content" id="mainContent">
+
+<!-- ==================== HOME PAGE ==================== -->
+<section class="page-section active" id="page-home">
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge"><span>🇦🇹</span><span>مواد تدريب رسمية من ÖIF / Sprachportal</span></div>
+        <h1 class="hero-title">تدرب على امتحانات ÖIF بسهولة</h1>
+        <p class="hero-desc">نماذج امتحانات، أسئلة تدريبية، وحلول للمستويات A2 إلى C1. كل المواد الرسمية من ÖIF و Sprachportal في مكان واحد.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary btn-lg" onclick="navigateTo('training')"><span>🚀</span> ابدأ التدريب</button>
+          <button class="btn btn-secondary btn-lg" onclick="navigateTo('levels')"><span>📊</span> اختر مستواك</button>
+          <button class="btn btn-accent btn-lg" onclick="navigateTo('models')"><span>📄</span> نماذج الامتحانات</button>
+          <button class="btn btn-success btn-lg" onclick="navigateTo('wow')"><span>🇦🇹</span> أسئلة الاندماج</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" style="margin-top: -1.5rem; position: relative; z-index: 2;">
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-value">4</div><div class="stat-label">مستويات (A2 - C1)</div></div>
+      <div class="stat-card"><div class="stat-value">5</div><div class="stat-label">مهارات (Hören, Lesen...)</div></div>
+      <div class="stat-card"><div class="stat-value">100+</div><div class="stat-label">سؤال تدريبي</div></div>
+      <div class="stat-card"><div class="stat-value" id="homeSolvedCount">0</div><div class="stat-label">سؤال محلول</div></div>
+    </div>
+  </div>
+
+  <div class="container section-padding">
+    <h2 class="section-title">أنواع الامتحان</h2>
+    <p class="section-subtitle">تعرف على الفرق بين أنواع امتحانات ÖIF</p>
+    <div class="grid-3">
+      <div class="exam-type-card">
+        <div class="exam-type-icon" style="background: linear-gradient(135deg, #0ea5e9, #0284c7); color: white;">📝</div>
+        <h3 class="card-title">Deutschprüfung</h3>
+        <p class="card-text">امتحان اللغة الألمانية فقط. يختبر مهاراتك في Hören, Lesen, Schreiben, و Sprechen. لا يحتوي على أسئلة الاندماج.</p>
+      </div>
+      <div class="exam-type-card">
+        <div class="exam-type-icon" style="background: linear-gradient(135deg, #10b981, #059669); color: white;">🇦🇹</div>
+        <h3 class="card-title">Integrationsprüfung</h3>
+        <p class="card-text">امتحان الاندماج. يتضمن امتحان اللغة الألمانية + جزء Werte- und Orientierungswissen (أسئلة القيم والتوجه).</p>
+      </div>
+      <div class="exam-type-card">
+        <div class="exam-type-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: white;">📚</div>
+        <h3 class="card-title">Werte- und Orientierungswissen</h3>
+        <p class="card-text">جزء أسئلة الاندماج. 18 سؤالاً (9 صح/خطأ + 9 اختيار من متعدد). يجب الحصول على 25 نقطة من 45.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container section-padding" style="padding-top: 0;">
+    <h2 class="section-title">اختر مستواك</h2>
+    <p class="section-subtitle">ابدأ التدريب حسب مستواك الحالي</p>
+    <div class="grid-4">
+      <div class="level-card" onclick="navigateTo('training', 'A2')">
+        <div class="level-badge a2">A2</div>
+        <div class="level-name">المستوى A2</div>
+        <div class="level-desc">للتمديد لـ 3 سنوات</div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span></div>
+        <button class="btn btn-primary btn-sm" style="width: 100%;">ابدأ التدريب</button>
+      </div>
+      <div class="level-card" onclick="navigateTo('training', 'B1')">
+        <div class="level-badge b1">B1</div>
+        <div class="level-name">المستوى B1</div>
+        <div class="level-desc">للجنسية أو الإقامة الدائمة</div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span><span class="skill-tag">Sprachbausteine</span></div>
+        <button class="btn btn-primary btn-sm" style="width: 100%;">ابدأ التدريب</button>
+      </div>
+      <div class="level-card" onclick="navigateTo('training', 'B2')">
+        <div class="level-badge b2">B2</div>
+        <div class="level-name">المستوى B2</div>
+        <div class="level-desc">مستوى متقدم</div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span></div>
+        <button class="btn btn-primary btn-sm" style="width: 100%;">ابدأ التدريب</button>
+      </div>
+      <div class="level-card" onclick="navigateTo('training', 'C1')">
+        <div class="level-badge c1">C1</div>
+        <div class="level-name">المستوى C1</div>
+        <div class="level-desc">مستوى متقدم جداً</div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span></div>
+        <button class="btn btn-primary btn-sm" style="width: 100%;">ابدأ التدريب</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container section-padding" style="padding-top: 0;">
+    <h2 class="section-title">لماذا ÖIF Master؟</h2>
+    <p class="section-subtitle">كل ما تحتاجه للتحضير لامتحان ÖIF في مكان واحد</p>
+    <div class="grid-3">
+      <div class="card" style="text-align: center;">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">📚</div>
+        <h3 class="card-title">مواد رسمية</h3>
+        <p class="card-text">جميع المواد من مصادر رسمية: ÖIF و Sprachportal. نماذج Modelltests و Übungstests حقيقية.</p>
+      </div>
+      <div class="card" style="text-align: center;">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">🎯</div>
+        <h3 class="card-title">تدريب تفاعلي</h3>
+        <p class="card-text">أسئلة تدريبية تفاعلية مع إجابات فورية، شريط تقدم، وإمكانية حفظ الأسئلة المفضلة.</p>
+      </div>
+      <div class="card" style="text-align: center;">
+        <div style="font-size: 3rem; margin-bottom: 1rem;">📱</div>
+        <h3 class="card-title">مناسب للجوال</h3>
+        <p class="card-text">تصميم متجاوب 100% للموبايل. تدرب في أي وقت وفي أي مكان. وضع ليلي ونهاري.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== LEVELS PAGE ==================== -->
+<section class="page-section" id="page-levels">
+  <div class="container section-padding">
+    <h2 class="section-title">المستويات</h2>
+    <p class="section-subtitle">اختر المستوى المناسب لك وابدأ التدريب</p>
+    <div class="grid-2">
+      <div class="level-card" onclick="navigateTo('training', 'A2')">
+        <div class="level-badge a2">A2</div>
+        <div class="level-name">A2 - Fit für Österreich</div>
+        <div class="level-desc">مستوى أساسي مطلوب لتمديد الإقامة لـ 3 سنوات</div>
+        <div style="text-align: left; margin-bottom: 1rem;">
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>المدة:</strong> حوالي 3 ساعات</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>الأجزاء:</strong> Hören (30 د), Lesen (45 د), Schreiben (30 د), Sprechen (15 د)</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;"><strong>النجاح:</strong> 25 نقطة في Lesen+Hören، 10 في Schreiben، 15 في Sprechen</p>
+        </div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span></div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('training', 'A2')">ابدأ التدريب</button>
+          <button class="btn btn-secondary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('models')">عرض النماذج</button>
+        </div>
+      </div>
+      <div class="level-card" onclick="navigateTo('training', 'B1')">
+        <div class="level-badge b1">B1</div>
+        <div class="level-name">B1 - Deutsch-Test für Österreich (DTÖ)</div>
+        <div class="level-desc">مستوى متوسط مطلوب للجنسية أو الإقامة الدائمة</div>
+        <div style="text-align: left; margin-bottom: 1rem;">
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>المدة:</strong> حوالي 4 ساعات</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>الأجزاء:</strong> Hören (25 د), Lesen (45 د), Schreiben (30 د), Sprechen (16 د), Sprachbausteine</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;"><strong>النجاح:</strong> 33 نقطة في Hören+Lesen، 15 في Schreiben، 75 في Sprechen</p>
+        </div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span><span class="skill-tag">Sprachbausteine</span></div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('training', 'B1')">ابدأ التدريب</button>
+          <button class="btn btn-secondary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('models')">عرض النماذج</button>
+        </div>
+      </div>
+      <div class="level-card" onclick="navigateTo('training', 'B2')">
+        <div class="level-badge b2">B2</div>
+        <div class="level-name">B2 - ÖIF-Test</div>
+        <div class="level-desc">مستوى متقدم للمهنيين والأكاديميين</div>
+        <div style="text-align: left; margin-bottom: 1rem;">
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>المدة:</strong> حوالي 4 ساعات</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>الأجزاء:</strong> Hören, Lesen, Schreiben, Sprechen</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;"><strong>النجاح:</strong> درجات أعلى في جميع الأجزاء</p>
+        </div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span></div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('training', 'B2')">ابدأ التدريب</button>
+          <button class="btn btn-secondary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('models')">عرض النماذج</button>
+        </div>
+      </div>
+      <div class="level-card" onclick="navigateTo('training', 'C1')">
+        <div class="level-badge c1">C1</div>
+        <div class="level-name">C1 - ÖIF-Test</div>
+        <div class="level-desc">مستوى متقدم جداً للأغراض الأكاديمية والمهنية العالية</div>
+        <div style="text-align: left; margin-bottom: 1rem;">
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>المدة:</strong> حوالي 4 ساعات</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>الأجزاء:</strong> Hören, Lesen, Schreiben, Sprechen</p>
+          <p style="color: var(--text-secondary); font-size: 0.9rem;"><strong>النجاح:</strong> درجات عالية في جميع الأجزاء</p>
+        </div>
+        <div class="level-skills"><span class="skill-tag">Hören</span><span class="skill-tag">Lesen</span><span class="skill-tag">Schreiben</span><span class="skill-tag">Sprechen</span></div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button class="btn btn-primary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('training', 'C1')">ابدأ التدريب</button>
+          <button class="btn btn-secondary btn-sm" style="flex: 1;" onclick="event.stopPropagation(); navigateTo('models')">عرض النماذج</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TRAINING PAGE ==================== -->
+<section class="page-section" id="page-training">
+  <div class="container section-padding">
+    <h2 class="section-title">التدريب حسب المهارة</h2>
+    <p class="section-subtitle">اختر المستوى والمهارة التي تريد التدرب عليها</p>
+
+    <div class="tabs-container" id="trainingLevelTabs">
+      <button class="tab-btn active" onclick="setTrainingLevel('A2')">A2</button>
+      <button class="tab-btn" onclick="setTrainingLevel('B1')">B1</button>
+      <button class="tab-btn" onclick="setTrainingLevel('B2')">B2</button>
+      <button class="tab-btn" onclick="setTrainingLevel('C1')">C1</button>
+    </div>
+
+    <div id="trainingSkillsGrid">
+      <div class="grid-3" style="margin-bottom: 2rem;">
+        <div class="skill-card" onclick="startTraining('Hören')">
+          <div class="skill-icon hoeren">🎧</div>
+          <h3 class="card-title">Hören</h3>
+          <p class="card-text">فهم المحادثات والإعلانات والتعليمات الشفهية</p>
+          <button class="btn btn-primary btn-sm">ابدأ التدريب</button>
+        </div>
+        <div class="skill-card" onclick="startTraining('Lesen')">
+          <div class="skill-icon lesen">📖</div>
+          <h3 class="card-title">Lesen</h3>
+          <p class="card-text">فهم النصوص والإعلانات والرسائل والمقالات</p>
+          <button class="btn btn-primary btn-sm">ابدأ التدريب</button>
+        </div>
+        <div class="skill-card" onclick="startTraining('Schreiben')">
+          <div class="skill-icon schreiben">✍️</div>
+          <h3 class="card-title">Schreiben</h3>
+          <p class="card-text">كتابة رسائل ونصوص وإجابات على أسئلة</p>
+          <button class="btn btn-primary btn-sm">ابدأ التدريب</button>
+        </div>
+        <div class="skill-card" onclick="startTraining('Sprechen')">
+          <div class="skill-icon sprechen">🗣️</div>
+          <h3 class="card-title">Sprechen</h3>
+          <p class="card-text">التعبير الشفهي والمحادثة والوصف</p>
+          <button class="btn btn-primary btn-sm">ابدأ التدريب</button>
+        </div>
+        <div class="skill-card" onclick="startTraining('Sprachbausteine')">
+          <div class="skill-icon sprachbausteine">🧩</div>
+          <h3 class="card-title">Sprachbausteine</h3>
+          <p class="card-text">إكمال الجمل واختيار الكلمة المناسبة (B1 فقط)</p>
+          <button class="btn btn-primary btn-sm">ابدأ التدريب</button>
+        </div>
+        <div class="skill-card" onclick="startTraining('Lösungen')">
+          <div class="skill-icon" style="background: linear-gradient(135deg, #64748b, #475569);">🔑</div>
+          <h3 class="card-title">Lösungen</h3>
+          <p class="card-text">الإجابات النموذجية والحلول</p>
+          <button class="btn btn-primary btn-sm">عرض الحلول</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="trainingQuizArea" style="display: none;">
+      <div class="quiz-header">
+        <div>
+          <span class="badge badge-blue" id="quizLevelBadge">A2</span>
+          <span class="badge badge-green" id="quizSkillBadge">Hören</span>
+        </div>
+        <div class="quiz-score">
+          <span>✅</span>
+          <span id="quizScore">0 / 0</span>
+        </div>
+      </div>
+      <div class="progress-container">
+        <div class="progress-bar" id="quizProgress" style="width: 0%;"></div>
+      </div>
+      <div id="quizQuestions"></div>
+      <div class="quiz-actions">
+        <button class="btn btn-primary" onclick="showAnswer()">إظهار الإجابة</button>
+        <button class="btn btn-secondary" onclick="nextQuestion()">السؤال التالي →</button>
+        <button class="btn btn-ghost" onclick="backToSkills()">🔙 العودة للمهارات</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MODELS PAGE ==================== -->
+<section class="page-section" id="page-models">
+  <div class="container section-padding">
+    <h2 class="section-title">نماذج الامتحانات</h2>
+    <p class="section-subtitle">Modelltests و Übungstests رسمية من ÖIF / Sprachportal</p>
+
+    <div class="alert alert-warning">
+      <span>⚠️</span>
+      <div><strong>تنبيه مهم:</strong> هذه مواد تدريب رسمية للتحضير فقط. الأسئلة في الامتحان الفعلي قد تختلف. المصدر الرسمي (Sprachportal) هو المرجع النهائي.</div>
+    </div>
+
+    <div class="tabs-container" id="modelsLevelTabs">
+      <button class="tab-btn active" onclick="filterModels('all')">الكل</button>
+      <button class="tab-btn" onclick="filterModels('A2')">A2</button>
+      <button class="tab-btn" onclick="filterModels('B1')">B1</button>
+      <button class="tab-btn" onclick="filterModels('B2')">B2</button>
+      <button class="tab-btn" onclick="filterModels('C1')">C1</button>
+    </div>
+
+    <div class="grid-2" id="modelsGrid">
+      <div class="model-card" data-level="A2">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #10b981, #059669);">A2</span>
+          <span class="model-type">Modelltest</span>
+        </div>
+        <div class="model-name">A2 - ÖIF-TEST neu Modelltest</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Hörtexte</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/a2-oeif-test-neu-modelltest/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="A2">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #10b981, #059669);">A2</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">A2 - ÖIF-TEST neu Übungstest 1</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/a2-oeif-test-neu-uebungstest-1/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="A2">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #10b981, #059669);">A2</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">A2 - ÖIF-TEST neu Übungstest 2</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/a2-oeif-test-neu-uebungstest-2/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="A2">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #10b981, #059669);">A2</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">A2 - ÖIF-TEST neu Übungstest 3</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/a2-oeif-test-neu-uebungstest-3/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="B1">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">B1</span>
+          <span class="model-type">Modelltest</span>
+        </div>
+        <div class="model-name">B1 - DTÖ Modelltest</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprachbausteine</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/b1-dtoe-modelltest/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="B1">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">B1</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">B1 - DTÖ Übungstest 1</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprachbausteine</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/b1-dtoe-uebungstest-1/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="B1">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">B1</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">B1 - DTÖ Übungstest 2</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprachbausteine</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/b1-dtoe-uebungstest-2/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="B1">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">B1</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">B1 - DTÖ Übungstest 3</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprachbausteine</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/b1-dtoe-uebungstest-3/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="B2">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">B2</span>
+          <span class="model-type">Modelltest</span>
+        </div>
+        <div class="model-name">B2 - ÖIF-Test Modelltest</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Hörtexte</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/b2-oeif-test-modelltest/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="B2">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">B2</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">B2 - ÖIF-Test Übungstest 1</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/b2-oeif-test-uebungstest-1/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="B2">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">B2</span>
+          <span class="model-type">Übungstest</span>
+        </div>
+        <div class="model-name">B2 - ÖIF-Test Übungstest 2</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/b2-oeif-test-uebungstest-2/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+
+      <div class="model-card" data-level="C1">
+        <div class="model-header">
+          <span class="model-level" style="background: linear-gradient(135deg, #f59e0b, #d97706);">C1</span>
+          <span class="model-type">Modelltest</span>
+        </div>
+        <div class="model-name">C1 - ÖIF-Test Modelltest</div>
+        <div class="model-meta">
+          <span class="model-meta-tag"><span class="dot"></span> Hören</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lesen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Schreiben</span>
+          <span class="model-meta-tag"><span class="dot"></span> Sprechen</span>
+          <span class="model-meta-tag"><span class="dot"></span> Lösungen</span>
+        </div>
+        <a href="https://sprachportal.at/lernmaterial/c1-oeif-test-modelltest/" target="_blank" class="btn btn-primary btn-sm" style="width: 100%;">📥 تحميل من Sprachportal</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== WOW PAGE (Werte & Orientierung) ==================== -->
+<section class="page-section" id="page-wow">
+  <div class="container section-padding">
+    <h2 class="section-title">Werte- und Orientierungswissen</h2>
+    <p class="section-subtitle">أسئلة الاندماج - القيم والتوجه في النمسا</p>
+
+    <div class="alert alert-info">
+      <span>ℹ️</span>
+      <div><strong>معلومة:</strong> هذا الجزء يحتوي على 18 سؤالاً (9 صح/خطأ + 9 اختيار من متعدد). المدة 40 دقيقة. يجب الحصول على 25 نقطة من 45 للنجاح.</div>
+    </div>
+
+    <div class="tabs-container" id="wowLevelTabs">
+      <button class="tab-btn active" onclick="filterWow('A2')">A2</button>
+      <button class="tab-btn" onclick="filterWow('B1')">B1</button>
+      <button class="tab-btn" onclick="filterWow('B2')">B2</button>
+    </div>
+
+    <div class="topic-filter" id="wowTopicFilter">
+      <button class="topic-chip active" onclick="filterWowTopic('all')">الكل</button>
+      <button class="topic-chip" onclick="filterWowTopic('life')">الحياة في النمسا</button>
+      <button class="topic-chip" onclick="filterWowTopic('laws')">القوانين</button>
+      <button class="topic-chip" onclick="filterWowTopic('education')">التعليم</button>
+      <button class="topic-chip" onclick="filterWowTopic('work')">العمل</button>
+      <button class="topic-chip" onclick="filterWowTopic('health')">الصحة</button>
+      <button class="topic-chip" onclick="filterWowTopic('housing')">السكن</button>
+      <button class="topic-chip" onclick="filterWowTopic('values')">القيم والتعايش</button>
+    </div>
+
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input type="text" class="search-input" placeholder="ابحث في الأسئلة..." id="wowSearch" oninput="searchWow(this.value)">
+    </div>
+
+    <div id="wowQuestions">
+      <div class="question-card wow-question" data-topic="laws" data-level="A2">
+        <div class="question-header">
+          <span class="question-number">1</span>
+          <span class="question-type">صح / خطأ</span>
+          <span class="badge badge-blue">القوانين</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">Wer in Österreich ist, muss die staatlichen Gesetze befolgen. Dabei ist es egal, woher die Person kommt.</span>
+          <span class="ar">من يوجد في النمسا يجب أن يتبع قوانين الدولة. لا يهم من أين يأتي الشخص.</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">a</span>
+            <span>richtig (صح)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">b</span>
+            <span>falsch (خطأ)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: richtig (صح)</div>
+          <div class="explanation">كل من يعيش في النمسا ملزم باتباع القوانين النمساوية بغض النظر عن جنسيته أو أصله. هذا مبدأ أساسي في دولة القانون (Rechtsstaat).</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+
+      <div class="question-card wow-question" data-topic="laws" data-level="A2">
+        <div class="question-header">
+          <span class="question-number">2</span>
+          <span class="question-type">اختيار من متعدد</span>
+          <span class="badge badge-blue">القوانين</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">Wer muss die österreichischen Gesetze befolgen?</span>
+          <span class="ar">من يجب أن يتبع القوانين النمساوية؟</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">a</span>
+            <span>Nur österreichische Staatsbürgerinnen und Staatsbürger. (المواطنون النمساويون فقط)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">b</span>
+            <span>Nur Christinnen und Christen. (المسيحيون فقط)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">c</span>
+            <span>Alle Menschen, die in Österreich sind. (جميع الناس الموجودين في النمسا)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: c - Alle Menschen, die in Österreich sind.</div>
+          <div class="explanation">القانون ينطبق على جميع الأشخاص الموجودين في النمسا، بغض النظر عن الجنسية أو الدين.</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+
+      <div class="question-card wow-question" data-topic="values" data-level="A2">
+        <div class="question-header">
+          <span class="question-number">3</span>
+          <span class="question-type">صح / خطأ</span>
+          <span class="badge badge-purple">القيم والتعايش</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">Damit Demokratie funktionieren kann, ist es wichtig, dass sich viele Menschen aktiv an der Gesellschaft beteiligen und gemeinsame Entscheidungen treffen.</span>
+          <span class="ar">لكي تعمل الديمقراطية، من المهم أن يشارك العديد من الناس بنشاط في المجتمع ويتخذون قرارات مشتركة.</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">a</span>
+            <span>richtig (صح)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">b</span>
+            <span>falsch (خطأ)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: richtig (صح)</div>
+          <div class="explanation">المشاركة النشطة في المجتمع واتخاذ القرارات المشتركة هي أساس الديمقراطية.</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+
+      <div class="question-card wow-question" data-topic="work" data-level="A2">
+        <div class="question-header">
+          <span class="question-number">4</span>
+          <span class="question-type">صح / خطأ</span>
+          <span class="badge badge-green">العمل</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">In Österreich funktioniert die Wirtschaft sehr gut, weil viele Menschen arbeiten gehen und Steuern zahlen.</span>
+          <span class="ar">الاقتصاد في النمسا يعمل بشكل جيد لأن العديد من الناس يذهبون للعمل ويدفعون الضرائب.</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">a</span>
+            <span>richtig (صح)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">b</span>
+            <span>falsch (خطأ)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: richtig (صح)</div>
+          <div class="explanation">الاقتصاد النمساوي يعتمد على عمل المواطنين ودفع الضرائب لتمويل الخدمات العامة.</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+
+      <div class="question-card wow-question" data-topic="health" data-level="B1">
+        <div class="question-header">
+          <span class="question-number">5</span>
+          <span class="question-type">اختيار من متعدد</span>
+          <span class="badge badge-red">الصحة</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">Wer ist in Österreich meist die erste Ansprechpartnerin/der erste Ansprechpartner im Gesundheitssystem?</span>
+          <span class="ar">من هو الشخص الأول الذي تلجأ إليه في نظام الصحة في النمسا؟</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">a</span>
+            <span>Die Hausärztin/der Hausarzt (طبيب العائلة)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">b</span>
+            <span>Der Notarzt/ die Notärztin (طبيب الطوارئ)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">c</span>
+            <span>Der Krankenhausarzt/ die Krankenhausärztin (طبيب المستشفى)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: a - Die Hausärztin/der Hausarzt</div>
+          <div class="explanation">طبيب العائلة (Hausarzt) هو أول نقطة اتصال في نظام الصحة النمساوي. يجب التسجيل لدى طبيب عائلة.</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+
+      <div class="question-card wow-question" data-topic="education" data-level="B1">
+        <div class="question-header">
+          <span class="question-number">6</span>
+          <span class="question-type">صح / خطأ</span>
+          <span class="badge badge-orange">التعليم</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">Bildung ist in Österreich Männern und Frauen, Buben und Mädchen gleichermaßen offen.</span>
+          <span class="ar">التعليم في النمسا متاح للرجال والنساء، الأولاد والبنات بالتساوي.</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">a</span>
+            <span>richtig (صح)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">b</span>
+            <span>falsch (خطأ)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: richtig (صح)</div>
+          <div class="explanation">التعليم في النمسا متاح للجميع بالتساوي بغض النظر عن الجنس أو العمر أو الثروة أو الأصل.</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+
+      <div class="question-card wow-question" data-topic="housing" data-level="B1">
+        <div class="question-header">
+          <span class="question-number">7</span>
+          <span class="question-type">اختيار من متعدد</span>
+          <span class="badge badge-blue">السكن</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">Was ist wichtig für das Zusammenleben in der Nachbarschaft?</span>
+          <span class="ar">ما هو المهم للعيش معاً في الحي؟</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">a</span>
+            <span>Man darf laut Musik hören, wann man will. (يمكنك سماع الموسيقى بصوت عالٍ متى شئت)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">b</span>
+            <span>Man sollte Rücksicht auf die Nachbarn nehmen. (يجب مراعاة الجيران)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">c</span>
+            <span>Man muss nicht grüßen, wenn man sich trifft. (لا تحتاج للتحية عند اللقاء)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: b - Man sollte Rücksicht auf die Nachbarn nehmen.</div>
+          <div class="explanation">مراعاة الجيران (Rücksicht) هي قيمة أساسية في التعايش في النمسا. يجب احترام أوقات الراحة (Ruhezeiten).</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+
+      <div class="question-card wow-question" data-topic="values" data-level="B1">
+        <div class="question-header">
+          <span class="question-number">8</span>
+          <span class="question-type">صح / خطأ</span>
+          <span class="badge badge-purple">القيم والتعايش</span>
+          <button class="fav-btn" onclick="toggleFav(this)" title="حفظ">♡</button>
+        </div>
+        <div class="question-text">
+          <span class="de">In Österreich darf jeder Mensch sein eigenes Leben (Glauben, Tradition, Interessen) so leben, wie er das möchte, aber er darf nicht gegen das Gesetz verstoßen.</span>
+          <span class="ar">في النمسا، يمكن لكل شخص أن يعيش حياته (معتقده، تقاليده، اهتماماته) كما يريد، لكن لا يجوز أن ينتهك القانون.</span>
+        </div>
+        <div class="options-list">
+          <div class="option-item" onclick="selectOption(this, true)">
+            <span class="option-letter">a</span>
+            <span>richtig (صح)</span>
+          </div>
+          <div class="option-item" onclick="selectOption(this, false)">
+            <span class="option-letter">b</span>
+            <span>falsch (خطأ)</span>
+          </div>
+        </div>
+        <div class="answer-reveal">
+          <div class="correct-answer">✅ الإجابة الصحيحة: richtig (صح)</div>
+          <div class="explanation">الحرية الشخصية في النمسا محدودة باحترام القانون. لا يوجد أي عقيدة أو قاعدة فوق القانون.</div>
+        </div>
+        <div class="action-btns">
+          <button class="action-btn" onclick="showAnswer(this)">👁️ إظهار الإجابة</button>
+          <button class="action-btn" onclick="copyQuestion(this)">📋 نسخ</button>
+          <button class="action-btn" onclick="shareQuestion(this)">🔗 مشاركة</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert alert-info" style="margin-top: 2rem;">
+      <span>📥</span>
+      <div><strong>تحميل Fragenkataloge:</strong> يمكنك تحميل Fragenkataloge كاملة من <a href="https://sprachportal.at/kurse-und-pruefungen/pruefungsmaterialien/alle-angebote/" target="_blank" style="color: var(--primary); text-decoration: underline;">Sprachportal</a> (PDF مجاني).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== LINKS PAGE ==================== -->
+<section class="page-section" id="page-links">
+  <div class="container section-padding">
+    <h2 class="section-title">الروابط الرسمية</h2>
+    <p class="section-subtitle">مصادر رسمية من ÖIF و Sprachportal للتحضير للامتحان</p>
+
+    <div class="alert alert-warning">
+      <span>⚠️</span>
+      <div><strong>ملاحظة مهمة:</strong> المصدر الرسمي (Sprachportal / ÖIF) هو المرجع النهائي دائماً. هذا الموقع يجمع الروابط فقط للتسهيل.</div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h3 style="margin-bottom: 1rem; font-size: 1.1rem;">📚 Prüfungsmaterialien (مواد الامتحان)</h3>
+        <a href="https://sprachportal.at/kurse-und-pruefungen/pruefungsmaterialien/uebungstests/" target="_blank" class="link-card">
+          <div class="link-icon">📄</div>
+          <div class="link-info">
+            <div class="link-title">Übungstests als Download</div>
+            <div class="link-desc">Modelltests و Übungstests للمستويات A1-C1 - PDF مجاني</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://sprachportal.at/kurse-und-pruefungen/pruefungen/online-uebungstests/" target="_blank" class="link-card">
+          <div class="link-icon">💻</div>
+          <div class="link-info">
+            <div class="link-title">Online-Übungstests</div>
+            <div class="link-desc">اختبارات تفاعلية أونلاين للتدريب</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://sprachportal.at/kurse-und-pruefungen/pruefungsmaterialien/alle-angebote/" target="_blank" class="link-card">
+          <div class="link-icon">📋</div>
+          <div class="link-info">
+            <div class="link-title">Alle Prüfungsmaterialien</div>
+            <div class="link-desc">جميع مواد التحضير المتاحة</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom: 1rem; font-size: 1.1rem;">🇦🇹 Werte- und Orientierungswissen</h3>
+        <a href="https://sprachportal.at/kurse-und-pruefungen/pruefungsmaterialien/fragenkataloge-werte-und-orientierungswissen/" target="_blank" class="link-card">
+          <div class="link-icon">❓</div>
+          <div class="link-info">
+            <div class="link-title">Fragenkataloge</div>
+            <div class="link-desc">كتالوجات الأسئلة للمستويات A2, B1, B2</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://www.bmeia.gv.at/fileadmin/user_upload/Zentrale/Integration/Zusammenleben/Wertebroschuere_Lernunterlage_de_fa_Web.pdf" target="_blank" class="link-card">
+          <div class="link-icon">📖</div>
+          <div class="link-info">
+            <div class="link-title">Mein Leben in Österreich</div>
+            <div class="link-desc">كتيب "حياتي في النمسا" - المرجع الرئيسي للأسئلة</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://www.integrationsfonds.at/app" target="_blank" class="link-card">
+          <div class="link-icon">📱</div>
+          <div class="link-info">
+            <div class="link-title">ÖIF App</div>
+            <div class="link-desc">تطبيق "Meine Integration in Österreich" للجوال</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom: 1rem; font-size: 1.1rem;">📅 Prüfungstermine (مواعيد الامتحان)</h3>
+        <a href="https://sprachportal.at/deutsch-lernen/a2/pruefungen/" target="_blank" class="link-card">
+          <div class="link-icon">📅</div>
+          <div class="link-info">
+            <div class="link-title">Prüfungstermine A2</div>
+            <div class="link-desc">مواعيد امتحان A2</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://sprachportal.at/deutsch-lernen/b1/pruefungen/" target="_blank" class="link-card">
+          <div class="link-icon">📅</div>
+          <div class="link-info">
+            <div class="link-title">Prüfungstermine B1</div>
+            <div class="link-desc">مواعيد امتحان B1</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://sprachportal.at/deutsch-lernen/b2/pruefungen/" target="_blank" class="link-card">
+          <div class="link-icon">📅</div>
+          <div class="link-info">
+            <div class="link-title">Prüfungstermine B2</div>
+            <div class="link-desc">مواعيد امتحان B2</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom: 1rem; font-size: 1.1rem;">🏛️ ÖIF الرسمي</h3>
+        <a href="https://www.integrationsfonds.at/" target="_blank" class="link-card">
+          <div class="link-icon">🏛️</div>
+          <div class="link-info">
+            <div class="link-title">ÖIF Website</div>
+            <div class="link-desc">الموقع الرسمي للصندوق النمساوي للاندماج</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://sprachportal.at/" target="_blank" class="link-card">
+          <div class="link-icon">🌐</div>
+          <div class="link-info">
+            <div class="link-title">Sprachportal</div>
+            <div class="link-desc">بوابة اللغة الرسمية - مواد تعليمية وتحضيرية</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+        <a href="https://www.bundeskanzleramt.gv.at/agenda/integration/oesterreichischer-integrationsfonds.html" target="_blank" class="link-card">
+          <div class="link-icon">🏢</div>
+          <div class="link-info">
+            <div class="link-title">Bundeskanzleramt - ÖIF</div>
+            <div class="link-desc">معلومات رسمية من مكتب المستشار الفيدرالي</div>
+          </div>
+          <div class="link-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TIPS PAGE ==================== -->
+<section class="page-section" id="page-tips">
+  <div class="container section-padding">
+    <h2 class="section-title">نصائح النجاح</h2>
+    <p class="section-subtitle">نصائح عملية للتحضير لامتحان ÖIF</p>
+
+    <div class="grid-2">
+      <div class="tip-card">
+        <div class="tip-number">1</div>
+        <h3>كيف أذاكر للامتحان؟</h3>
+        <ul>
+          <li>ابدأ بالModelltest لفهم شكل الامتحان</li>
+          <li>خصص وقتًا يوميًا للتدريب (30-60 دقيقة)</li>
+          <li>ركز على نقاط الضعف أولاً</li>
+          <li>حاول حل Übungstests كاملة تحت ضغط الوقت</li>
+          <li>راجع الأخطاء وفهمها قبل الانتقال للسؤال التالي</li>
+        </ul>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-number">2</div>
+        <h3>كيف أتدرب على Hören (الاستماع)؟</h3>
+        <ul>
+          <li>استمع إلى Hörtexte الرسمية من Sprachportal</li>
+          <li>تدرب على أخذ الملاحظات أثناء الاستماع</li>
+          <li>ركز على الكلمات المفتاحية والأرقام</li>
+          <li>استمع لإذاعات نمساوية (Ö1, Ö3, FM4)</li>
+          <li>شاهد برامج نمساوية على YouTube</li>
+        </ul>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-number">3</div>
+        <h3>كيف أتدرب على Lesen (القراءة)؟</h3>
+        <ul>
+          <li>اقرأ إعلانات ونصوص من Modelltests</li>
+          <li>تدرب على فهم النصوص بسرعة</li>
+          <li>ركز على العنوان والفقرات الأولى</li>
+          <li>اقرأ صحف نمساوية (Der Standard, Kurier)</li>
+          <li>تدرب على إيجاد المعلومات المحددة</li>
+        </ul>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-number">4</div>
+        <h3>كيف أكتب Schreiben (الكتابة)؟</h3>
+        <ul>
+          <li>تعلم هيكل الرسالة الرسمية (Anrede, Grußformel)</li>
+          <li>تدرب على كتابة رسائل بريد إلكتروني</li>
+          <li>ركز على الأخطاء الإملائية (Rechtschreibung)</li>
+          <li>تدرب على الربط بين الجمل (Konjunktoren)</li>
+          <li>اكتب يوميًا حتى لو قليلاً</li>
+        </ul>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-number">5</div>
+        <h3>كيف أستعد لـ Sprechen (التحدث)؟</h3>
+        <ul>
+          <li>تدرب على تقديم نفسك (Sich vorstellen)</li>
+          <li>تدرب على وصف الصور (Bildbeschreibung)</li>
+          <li>تدرب مع شريك على المحادثة</li>
+          <li>سجل نفسك وأعد الاستماع</li>
+          <li>تدرب على التعبير عن الرأي</li>
+        </ul>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-number">6</div>
+        <h3>كيف أحفظ أسئلة Werte- und Orientierungswissen؟</h3>
+        <ul>
+          <li>اقرأ كتيب "Mein Leben in Österreich"</li>
+          <li>حمل Fragenkatalog من Sprachportal</li>
+          <li>استخدم تطبيق ÖIF للتدريب</li>
+          <li>ركز على القيم الأساسية: المساواة، الديمقراطية، سيادة القانون</li>
+          <li>تدرب على الإجابة بسرعة (40 دقيقة لـ 18 سؤال)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FAQ PAGE ==================== -->
+<section class="page-section" id="page-faq">
+  <div class="container section-padding">
+    <h2 class="section-title">الأسئلة الشائعة (FAQ)</h2>
+    <p class="section-subtitle">إجابات على أكثر الأسئلة شيوعاً عن امتحانات ÖIF</p>
+
+    <div class="faq-item open">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>ما الفرق بين Deutschprüfung و Integrationsprüfung؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <strong>Deutschprüfung:</strong> امتحان اللغة الألمانية فقط. يختبر Hören, Lesen, Schreiben, Sprechen. لا يحتوي على أسئلة الاندماج.<br><br>
+          <strong>Integrationsprüfung:</strong> يتضمن امتحان اللغة الألمانية + جزء Werte- und Orientierungswissen (18 سؤال عن القيم والتوجه في النمسا). مطلوب للحصول على الجنسية أو الإقامة الدائمة.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>ما الفرق بين Modelltest و Übungstest؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <strong>Modelltest:</strong> نموذج امتحان كامل يحاكي الامتحان الفعلي بالضبط. يحتوي على تعليمات مفصلة ومعايير تقييم.<br><br>
+          <strong>Übungstest:</strong> اختبار تدريبي يحتوي على أسئلة إضافية للتدريب. قد يكون أطول أو يحتوي على أنواع أسئلة إضافية.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>كيف أحجز امتحان ÖIF؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          1. اذهب إلى <a href="https://sprachportal.at" target="_blank" style="color: var(--primary);">Sprachportal</a> واختر "Prüfungstermine"<br>
+          2. اختر مستواك (A2, B1, B2, C1)<br>
+          3. اختر مركز الامتحان الأقرب إليك<br>
+          4. سجل عبر الإنترنت أو اتصل بالمركز مباشرة<br>
+          5. ادفع رسوم الامتحان (تختلف حسب المستوى والمركز)
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>ما الأوراق المطلوبة يوم الامتحان؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          - جواز السفر أو بطاقة الهوية الأوروبية (Lichtbildausweis)<br>
+          - بطاقة الإقامة النمساوية (Aufenthaltstitel)<br>
+          - بطاقة إجراءات اللجوء (Asyl-Verfahrenskarte) إن وجدت<br>
+          - رخصة القيادة النمساوية (Führerschein) كبديل<br>
+          - <strong>ملاحظة:</strong> لا يُسمح بإحضار قاموس أو هاتف!
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>كم تكلفة امتحان ÖIF؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          تختلف التكلفة حسب المستوى والمركز. بشكل عام:<br>
+          - A2: حوالي 100-150 يورو<br>
+          - B1: حوالي 150-200 يورو<br>
+          - B2: حوالي 180-250 يورو<br>
+          - C1: حوالي 200-300 يورو<br><br>
+          تحقق من الأسعار الحالية على موقع Sprachportal أو اتصل بالمركز المختار.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>كم مرة يمكنني إعادة الامتحان؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          يمكنك إعادة الامتحان عدة مرات. لا يوجد حد أقصى لعدد المحاولات. لكن يجب الانتظار فترة بين كل محاولة (عادة أسبوعين على الأقل). تحقق من شروط المركز المختار.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>هل يمكنني استخدام قاموس في الامتحان؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <strong>لا.</strong> لا يُسمح باستخدام قاموس أو أي مساعدات أخرى في امتحان ÖIF. يجب الاعتماد على معرفتك اللغوية فقط. لذلك من المهم التحضير الجيد مسبقاً.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" onclick="toggleFaq(this)">
+        <span>ما هي مدة صلاحية شهادة ÖIF؟</span>
+        <span class="icon">▼</span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          شهادة ÖIF لا تنتهي صلاحيتها. لكن بعض الجهات قد تطلب شهادة حديثة (مثلاً خلال آخر 2-3 سنوات). تحقق من متطلبات الجهة التي تقدم لها.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-text">ÖIF Master</div>
+        <p>موقع تعليمي عربي-ألماني لتحضير امتحانات ÖIF في النمسا. جميع المواد من مصادر رسمية: ÖIF و Sprachportal.</p>
+      </div>
+      <div class="footer-links">
+        <h4>التدريب</h4>
+        <a onclick="navigateTo('training')">التدريب حسب المهارة</a>
+        <a onclick="navigateTo('models')">نماذج الامتحانات</a>
+        <a onclick="navigateTo('wow')">Werte & Orientierung</a>
+      </div>
+      <div class="footer-links">
+        <h4>المعلومات</h4>
+        <a onclick="navigateTo('levels')">المستويات</a>
+        <a onclick="navigateTo('tips')">نصائح النجاح</a>
+        <a onclick="navigateTo('faq')">الأسئلة الشائعة</a>
+      </div>
+      <div class="footer-links">
+        <h4>روابط</h4>
+        <a onclick="navigateTo('links')">روابط رسمية</a>
+        <a href="https://sprachportal.at" target="_blank">Sprachportal ↗</a>
+        <a href="https://www.integrationsfonds.at" target="_blank">ÖIF ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>ÖIF Master - موقع غير رسمي. جميع المواد من مصادر رسمية. المصدر الرسمي هو المرجع النهائي.</p>
+      <p style="margin-top: 0.5rem;">Powered by ayoub.pw</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+<!-- ===== TOAST CONTAINER ===== -->
+<div class="toast-container" id="toastContainer"></div>
+
+</div><!-- app-container -->
+
+<script>
+// ===== STATE =====
+let currentPage = 'home';
+let currentTrainingLevel = 'A2';
+let currentTrainingSkill = '';
+let currentQuizIndex = 0;
+let quizScore = 0;
+let quizTotal = 0;
+let solvedQuestions = 0;
+let correctAnswers = 0;
+let darkMode = false;
+let favorites = JSON.parse(localStorage.getItem('oif_favorites') || '[]');
+let wowFilterLevel = 'A2';
+let wowFilterTopic = 'all';
+
+// ===== NAVIGATION =====
+function navigateTo(page, param) {
+  // Hide all sections
+  document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+
+  // Show target section
+  const target = document.getElementById('page-' + page);
+  if (target) {
+    target.classList.add('active');
+    currentPage = page;
+  }
+
+  // Update nav active states
+  document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(l => {
+    l.classList.toggle('active', l.dataset.page === page);
+  });
+
+  // Scroll to top
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Handle params
+  if (page === 'training' && param) {
+    setTrainingLevel(param);
+  }
+
+  // Update stats
+  updateStats();
+}
+
+// ===== MOBILE MENU =====
+function toggleMobileMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+  document.getElementById('mobileOverlay').classList.toggle('open');
+  document.body.style.overflow = document.getElementById('mobileMenu').classList.contains('open') ? 'hidden' : '';
+}
+
+// ===== DARK MODE =====
+function toggleDarkMode() {
+  darkMode = !darkMode;
+  document.documentElement.classList.toggle('dark', darkMode);
+  document.getElementById('theme-btn').textContent = darkMode ? '☀️' : '🌙';
+  localStorage.setItem('oif_darkmode', darkMode);
+}
+
+// Load dark mode preference
+if (localStorage.getItem('oif_darkmode') === 'true') {
+  darkMode = true;
+  document.documentElement.classList.add('dark');
+  document.getElementById('theme-btn').textContent = '☀️';
+}
+
+// ===== STATS =====
+function updateStats() {
+  const solved = localStorage.getItem('oif_solved') || '0';
+  const correct = localStorage.getItem('oif_correct') || '0';
+  document.getElementById('homeSolvedCount').textContent = solved;
+  document.getElementById('mobileSolvedCount').textContent = solved;
+  document.getElementById('mobileCorrectCount').textContent = correct;
+}
+
+// ===== TRAINING =====
+function setTrainingLevel(level) {
+  currentTrainingLevel = level;
+  document.querySelectorAll('#trainingLevelTabs .tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.textContent === level);
+  });
+
+  // Show skills grid, hide quiz
+  document.getElementById('trainingSkillsGrid').style.display = 'block';
+  document.getElementById('trainingQuizArea').style.display = 'none';
+}
+
+function startTraining(skill) {
+  currentTrainingSkill = skill;
+  document.getElementById('trainingSkillsGrid').style.display = 'none';
+  document.getElementById('trainingQuizArea').style.display = 'block';
+
+  document.getElementById('quizLevelBadge').textContent = currentTrainingLevel;
+  document.getElementById('quizSkillBadge').textContent = skill;
+
+  // Load sample questions based on level and skill
+  loadQuizQuestions();
+}
+
+function backToSkills() {
+  document.getElementById('trainingSkillsGrid').style.display = 'block';
+  document.getElementById('trainingQuizArea').style.display = 'none';
+}
+
+// Sample quiz data
+const quizData = {
+  'A2': {
+    'Hören': [
+      { q: 'Hören Sie den Text. Wann fährt der Zug ab?', ar: 'استمع للنص. متى يغادر القطار؟', options: ['a) Um 8:00 Uhr', 'b) Um 9:15 Uhr', 'c) Um 10:30 Uhr'], correct: 1 },
+      { q: 'Was kostet das Ticket nach Wien?', ar: 'كم يكلف التذكرة إلى فيينا؟', options: ['a) 15 Euro', 'b) 25 Euro', 'c) 35 Euro'], correct: 2 },
+    ],
+    'Lesen': [
+      { q: 'Lesen Sie den Text. Wo findet die Veranstaltung statt?', ar: 'اقرأ النص. أين يقام الحدث؟', options: ['a) Im Rathaus', 'b) Im Park', 'c) In der Schule'], correct: 0 },
+      { q: 'Wann ist das Büro geöffnet?', ar: 'متى يكون المكتب مفتوحاً؟', options: ['a) Montag bis Freitag', 'b) Nur am Wochenende', 'c) Jeden Tag'], correct: 0 },
+    ],
+    'Schreiben': [
+      { q: 'Schreiben Sie eine E-Mail an Ihren Chef. Sie sind krank.', ar: 'اكتب بريداً إلكترونياً لمديرك. أنت مريض.', options: ['a) Formelle E-Mail mit Betreff', 'b) Kurze Nachricht auf WhatsApp', 'c) Telefonanruf'], correct: 0 },
+    ],
+    'Sprechen': [
+      { q: 'Stellen Sie sich vor. Woher kommen Sie?', ar: 'قدم نفسك. من أين أنت؟', options: ['a) Nur Name sagen', 'b) Name, Herkunft, Beruf', 'c) Gar nichts sagen'], correct: 1 },
+    ]
+  },
+  'B1': {
+    'Hören': [
+      { q: 'Hören Sie das Interview. Was ist das Hauptthema?', ar: 'استمع للمقابلة. ما هو الموضوع الرئيسي؟', options: ['a) Umweltschutz', 'b) Gesundheit', 'c) Bildung'], correct: 0 },
+    ],
+    'Lesen': [
+      { q: 'Lesen Sie den Artikel. Was ist die Meinung des Autors?', ar: 'اقرأ المقال. ما هو رأي الكاتب؟', options: ['a) Pro Arbeit', 'b) Contra Arbeit', 'c) Neutral'], correct: 0 },
+    ],
+    'Schreiben': [
+      { q: 'Schreiben Sie einen Brief an die Stadtverwaltung.', ar: 'اكتب رسالة إلى إدارة المدينة.', options: ['a) Formeller Brief mit Anrede', 'b) E-Mail ohne Betreff', 'c) SMS'], correct: 0 },
+    ],
+    'Sprechen': [
+      { q: 'Beschreiben Sie das Bild. Was sehen Sie?', ar: 'صف الصورة. ماذا ترى؟', options: ['a) Ein Satz', 'b) Detaillierte Beschreibung', 'c) Gar nichts'], correct: 1 },
+    ],
+    'Sprachbausteine': [
+      { q: 'Ergänzen Sie: Ich ___ gerne Kaffee trinken.', ar: 'أكمل: أنا ___ شرب القهوة.', options: ['a) möchte', 'b) mögen', 'c) mag'], correct: 2 },
+    ]
+  }
+};
+
+function loadQuizQuestions() {
+  const data = quizData[currentTrainingLevel]?.[currentTrainingSkill] || [];
+  const container = document.getElementById('quizQuestions');
+
+  if (data.length === 0) {
+    container.innerHTML = '<div class="empty-state"><div class="empty-state-icon">📝</div><div class="empty-state-title">قريباً</div><div class="empty-state-desc">سيتم إضافة أسئلة تدريبية لهذا المستوى قريباً</div></div>';
+    return;
+  }
+
+  currentQuizIndex = 0;
+  quizScore = 0;
+  quizTotal = data.length;
+  showQuizQuestion(data[0]);
+  updateQuizProgress();
+}
+
+function showQuizQuestion(q) {
+  const container = document.getElementById('quizQuestions');
+  container.innerHTML = `
+    <div class="question-card">
+      <div class="question-header">
+        <span class="question-number">${currentQuizIndex + 1}</span>
+        <span class="question-type">${currentTrainingSkill}</span>
+      </div>
+      <div class="question-text">
+        <span class="de">${q.q}</span>
+        <span class="ar">${q.ar}</span>
+      </div>
+      <div class="options-list">
+        ${q.options.map((opt, i) => `
+          <div class="option-item" onclick="selectQuizOption(this, ${i}, ${q.correct})">
+            <span class="option-letter">${String.fromCharCode(97 + i)}</span>
+            <span>${opt}</span>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function selectQuizOption(el, selected, correct) {
+  const all = el.parentElement.querySelectorAll('.option-item');
+  all.forEach(o => o.style.pointerEvents = 'none');
+
+  if (selected === correct) {
+    el.classList.add('correct');
+    quizScore++;
+    correctAnswers++;
+    showToast('✅ إجابة صحيحة!', 'success');
+  } else {
+    el.classList.add('wrong');
+    all[correct].classList.add('correct');
+    showToast('❌ إجابة خاطئة', 'error');
+  }
+
+  solvedQuestions++;
+  localStorage.setItem('oif_solved', solvedQuestions);
+  localStorage.setItem('oif_correct', correctAnswers);
+  updateStats();
+  updateQuizProgress();
+}
+
+function updateQuizProgress() {
+  const pct = quizTotal > 0 ? ((currentQuizIndex + 1) / quizTotal * 100) : 0;
+  document.getElementById('quizProgress').style.width = pct + '%';
+  document.getElementById('quizScore').textContent = quizScore + ' / ' + (currentQuizIndex + 1);
+}
+
+function nextQuestion() {
+  const data = quizData[currentTrainingLevel]?.[currentTrainingSkill] || [];
+  currentQuizIndex++;
+  if (currentQuizIndex < data.length) {
+    showQuizQuestion(data[currentQuizIndex]);
+    updateQuizProgress();
+  } else {
+    showToast('🎉 انتهى التدريب! ' + quizScore + '/' + quizTotal + ' إجابات صحيحة', 'success');
+    backToSkills();
+  }
+}
+
+function showAnswer() {
+  // Show answer for current question
+  showToast('👁️ انقر على الخيار الصحيح لمعرفة الإجابة', 'info');
+}
+
+// ===== MODELS FILTER =====
+function filterModels(level) {
+  document.querySelectorAll('#modelsLevelTabs .tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.textContent === level || (level === 'all' && btn.textContent === 'الكل'));
+  });
+
+  document.querySelectorAll('#modelsGrid .model-card').forEach(card => {
+    if (level === 'all' || card.dataset.level === level) {
+      card.style.display = 'flex';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// ===== WOW FILTER =====
+function filterWow(level) {
+  wowFilterLevel = level;
+  document.querySelectorAll('#wowLevelTabs .tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.textContent === level);
+  });
+  applyWowFilter();
+}
+
+function filterWowTopic(topic) {
+  wowFilterTopic = topic;
+  document.querySelectorAll('#wowTopicFilter .topic-chip').forEach(btn => {
+    btn.classList.toggle('active', (topic === 'all' && btn.textContent === 'الكل') || btn.dataset.topic === topic);
+  });
+  applyWowFilter();
+}
+
+function applyWowFilter() {
+  document.querySelectorAll('.wow-question').forEach(q => {
+    const qLevel = q.dataset.level;
+    const qTopic = q.dataset.topic;
+
+    const levelMatch = qLevel === wowFilterLevel;
+    const topicMatch = wowFilterTopic === 'all' || qTopic === wowFilterTopic;
+
+    q.style.display = (levelMatch && topicMatch) ? 'block' : 'none';
+  });
+}
+
+function searchWow(query) {
+  document.querySelectorAll('.wow-question').forEach(q => {
+    const text = q.textContent.toLowerCase();
+    q.style.display = text.includes(query.toLowerCase()) ? 'block' : 'none';
+  });
+}
+
+// ===== FAQ =====
+function toggleFaq(el) {
+  el.parentElement.classList.toggle('open');
+}
+
+// ===== FAVORITES =====
+function toggleFav(btn) {
+  btn.classList.toggle('active');
+  btn.textContent = btn.classList.contains('active') ? '♥' : '♡';
+}
+
+// ===== SHOW ANSWER =====
+function showAnswer(btn) {
+  const card = btn.closest('.question-card');
+  const reveal = card.querySelector('.answer-reveal');
+  if (reveal) {
+    reveal.classList.toggle('show');
+    btn.textContent = reveal.classList.contains('show') ? '👁️ إخفاء الإجابة' : '👁️ إظهار الإجابة';
+  }
+}
+
+// ===== COPY QUESTION =====
+function copyQuestion(btn) {
+  const card = btn.closest('.question-card');
+  const text = card.querySelector('.question-text .de').textContent;
+  navigator.clipboard.writeText(text).then(() => {
+    showToast('📋 تم النسخ!', 'success');
+  });
+}
+
+// ===== SHARE QUESTION =====
+function shareQuestion(btn) {
+  const card = btn.closest('.question-card');
+  const text = card.querySelector('.question-text .de').textContent;
+  if (navigator.share) {
+    navigator.share({ title: 'ÖIF Master - سؤال', text: text });
+  } else {
+    navigator.clipboard.writeText(window.location.href + ' - ' + text);
+    showToast('🔗 تم نسخ الرابط!', 'success');
+  }
+}
+
+// ===== SELECT OPTION (for WOW) =====
+function selectOption(el, isCorrect) {
+  const all = el.parentElement.querySelectorAll('.option-item');
+  all.forEach(o => o.style.pointerEvents = 'none');
+
+  if (isCorrect) {
+    el.classList.add('correct');
+    correctAnswers++;
+    showToast('✅ إجابة صحيحة!', 'success');
+  } else {
+    el.classList.add('wrong');
+    // Mark correct one
+    all.forEach(o => {
+      if (o.onclick && o.onclick.toString().includes('true')) {
+        o.classList.add('correct');
+      }
+    });
+    showToast('❌ إجابة خاطئة', 'error');
+  }
+
+  solvedQuestions++;
+  localStorage.setItem('oif_solved', solvedQuestions);
+  localStorage.setItem('oif_correct', correctAnswers);
+  updateStats();
+}
+
+// ===== TOAST =====
+function showToast(message, type) {
+  const container = document.getElementById('toastContainer');
+  const toast = document.createElement('div');
+  toast.className = 'toast toast-' + type;
+  toast.textContent = message;
+  container.appendChild(toast);
+
+  setTimeout(() => {
+    toast.style.opacity = '0';
+    toast.style.transform = 'translateY(20px)';
+    setTimeout(() => toast.remove(), 300);
+  }, 3000);
+}
+
+// ===== BACK TO TOP =====
+window.addEventListener('scroll', () => {
+  const btn = document.getElementById('backToTop');
+  btn.classList.toggle('visible', window.scrollY > 500);
+});
+
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ===== HEADER SCROLL EFFECT =====
+window.addEventListener('scroll', () => {
+  const header = document.getElementById('header');
+  if (window.scrollY > 50) {
+    header.style.boxShadow = 'var(--shadow)';
+  } else {
+    header.style.boxShadow = 'none';
+  }
+});
+
+// ===== INIT =====
+document.addEventListener('DOMContentLoaded', () => {
+  updateStats();
+
+  // Check for saved stats
+  if (!localStorage.getItem('oif_solved')) {
+    localStorage.setItem('oif_solved', '0');
+    localStorage.setItem('oif_correct', '0');
+  }
+});
+</script>
+
+</body>
+</html>
